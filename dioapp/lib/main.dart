@@ -1,5 +1,5 @@
+import 'package:dioapp/pages/login/login.dart';
 import 'package:flutter/material.dart';
-import 'pages/initialview.dart';
 
 void main() {
   runApp(const MyApp());
@@ -10,9 +10,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: InitialView(),
-    );
+    return const MaterialApp(debugShowCheckedModeBanner: false, home: Login());
   }
 }

@@ -9,11 +9,12 @@ class CarBlocBloc extends Bloc<CarBlocEvent, CarBlocState> {
   CarBlocBloc() : super(LoadInitial()) {
     on<Cargardata>((event, emit) async {
       emit(LoadLoading());
+      await Future.delayed(const Duration(seconds: 2));
 
       final dio = Dio();
-      final url = "https://mocki.io/v1/fb361419-5a2a-46e9-a2be-8f766ca230d6";
+      final url = "https://mocki.io/v1/7b4a864e-0a6f-4c9a-a646-7070578661b9";
 
-      try{
+      try {
         final response = await dio.get(url);
 
         if (response.statusCode == 200) {
